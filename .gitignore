@@ -1,0 +1,14 @@
+venv/
+.venv
+#python cache files
+__pycache__/
+*.pyc
+#environmnet varibale and secrets
+.env
+.env*
+#IDEfiles 
+.vscode/
+.idea/
+#OS files 
+.DS_Store
+Thumbs.db
